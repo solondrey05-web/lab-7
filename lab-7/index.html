@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechSummit 2025 — Международная IT-конференция</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div class="page-wrapper">
+    <!-- 1. Шапка сайта -->
+    <header class="header">
+      <div class="container header__container">
+        <a href="#top" class="logo">
+          <span class="logo__icon">▲</span>
+          <span class="logo__text">TechSummit</span>
+        </a>
+
+        <nav class="nav" id="mainNav" aria-label="Навигация по конференции">
+          <ul class="nav__list">
+            <li><a href="#about-date" class="nav__link">О событии</a></li>
+            <li><a href="#schedule" class="nav__link">Программа</a></li>
+            <li><a href="#talks" class="nav__link">Доклады</a></li>
+            <li><a href="#speakers" class="nav__link">Спикеры</a></li>
+            <li><a href="#pricing" class="nav__link">Тарифы</a></li>
+          </ul>
+        </nav>
+
+        <div class="header__controls">
+          <button type="button" class="mode-switcher" id="modeSwitcher">
+            <span class="mode-switcher__desktop">📱 Mobile</span>
+            <span class="mode-switcher__mobile">🖥 Desktop</span>
+          </button>
+          <a href="#pricing" class="btn btn--primary btn--sm">Купить билет</a>
+          <button type="button" class="burger-btn" id="burgerBtn" aria-label="Открыть меню">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- 2. Главный экран -->
+      <section class="hero">
+        <div class="container hero__container">
+          <div class="hero__content">
+            <span class="hero__badge">Международная IT-конференция</span>
+            <h1 class="hero__title">Технологии сегодня — возможности завтра</h1>
+            <p class="hero__subtitle">
+              Три дня идей, знаний и новых контактов для профессионалов и энтузиастов цифровой индустрии.
+            </p>
+            <div class="hero__actions">
+              <a href="#pricing" class="btn btn--primary">Купить билет →</a>
+              <a href="#schedule" class="btn btn--outline-light">Посмотреть программу</a>
+            </div>
+          </div>
+
+          <div class="hero__visual">
+            <div class="hero-card">
+              <span class="hero-card__quote">«Больше чем конференция»</span>
+              <div class="hero-card__tags">
+                <span>AI &amp; ML</span>
+                <span>Web &amp; Cloud</span>
+                <span>Product &amp; UX</span>
+              </div>
+              <p class="hero-card__note">Офлайн в Москве + прямая онлайн-трансляция для всех участников</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Дата и место -->
+      <section id="about-date" class="event-meta">
+        <div class="container">
+          <div class="meta-bar">
+            <div class="meta-bar__item">
+              <span class="meta-bar__icon">📅</span>
+              <div>
+                <strong>15–17 мая 2025</strong>
+                <span>10:00 – 19:00 МСК</span>
+              </div>
+            </div>
+            <div class="meta-bar__item">
+              <span class="meta-bar__icon">📍</span>
+              <div>
+                <strong>Москва, ЦМТ</strong>
+                <span>Краснопресненская наб., 12</span>
+              </div>
+            </div>
+            <div class="meta-bar__item">
+              <span class="meta-bar__icon">🎤</span>
+              <div>
+                <strong>50+ спикеров</strong>
+                <span>3 потока докладов</span>
+              </div>
+            </div>
+            <div class="meta-bar__item">
+              <span class="meta-bar__icon">👥</span>
+              <div>
+                <strong>1000+ участников</strong>
+                <span>Нетворкинг и выставка</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Программа -->
+      <section id="schedule" class="schedule">
+        <div class="container">
+          <div class="section-header">
+            <h2>Программа</h2>
+            <div class="day-tabs">
+              <button type="button" class="day-tab day-tab--active" data-day="day-15">15 мая</button>
+              <button type="button" class="day-tab" data-day="day-16">16 мая</button>
+              <button type="button" class="day-tab" data-day="day-17">17 мая</button>
+            </div>
+          </div>
+
+          <div class="schedule-grid" id="day-15">
+            <article class="schedule-row">
+              <div class="schedule-row__time">10:00 – 11:00</div>
+              <div class="schedule-row__title">Открытие конференции и ключевой доклад</div>
+              <div class="schedule-row__hall"><span class="pill pill--blue">Главный зал</span></div>
+              <div class="schedule-row__speaker">Алексей Громов</div>
+            </article>
+
+            <article class="schedule-row">
+              <div class="schedule-row__time">11:30 – 12:30</div>
+              <div class="schedule-row__title">Будущее веб-разработки и AI-инструменты</div>
+              <div class="schedule-row__hall"><span class="pill pill--cyan">Зал 1</span></div>
+              <div class="schedule-row__speaker">Алексей Смирнов</div>
+            </article>
+
+            <article class="schedule-row">
+              <div class="schedule-row__time">14:00 – 15:00</div>
+              <div class="schedule-row__title">ИИ в реальных бизнес-задачах: кейсы внедрения</div>
+              <div class="schedule-row__hall"><span class="pill pill--indigo">Зал 2</span></div>
+              <div class="schedule-row__speaker">Илья Петров</div>
+            </article>
+
+            <article class="schedule-row">
+              <div class="schedule-row__time">15:30 – 16:30</div>
+              <div class="schedule-row__title">Продуктовый подход в 2025 году</div>
+              <div class="schedule-row__hall"><span class="pill pill--cyan">Зал 1</span></div>
+              <div class="schedule-row__speaker">Мария Ковалева</div>
+            </article>
+          </div>
+
+          <div class="schedule-grid schedule-grid--hidden" id="day-16">
+            <article class="schedule-row">
+              <div class="schedule-row__time">10:30 – 11:30</div>
+              <div class="schedule-row__title">Дизайн-системы и ускорение разработки</div>
+              <div class="schedule-row__hall"><span class="pill pill--blue">Главный зал</span></div>
+              <div class="schedule-row__speaker">Ольга Васильева</div>
+            </article>
+
+            <article class="schedule-row">
+              <div class="schedule-row__time">13:00 – 14:00</div>
+              <div class="schedule-row__title">Масштабирование высоконагруженных сервисов</div>
+              <div class="schedule-row__hall"><span class="pill pill--indigo">Зал 2</span></div>
+              <div class="schedule-row__speaker">Алексей Смирнов</div>
+            </article>
+          </div>
+
+          <div class="schedule-grid schedule-grid--hidden" id="day-17">
+            <article class="schedule-row">
+              <div class="schedule-row__time">11:00 – 12:30</div>
+              <div class="schedule-row__title">Воркшоп: интеграция LLM в корпоративный продукт</div>
+              <div class="schedule-row__hall"><span class="pill pill--cyan">Зал 1</span></div>
+              <div class="schedule-row__speaker">Илья Петров</div>
+            </article>
+
+            <article class="schedule-row">
+              <div class="schedule-row__time">17:00 – 18:30</div>
+              <div class="schedule-row__title">Закрытие конференции и вечерний нетворкинг</div>
+              <div class="schedule-row__hall"><span class="pill pill--blue">Главный зал</span></div>
+              <div class="schedule-row__speaker">Все спикеры</div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Доклады -->
+      <section id="talks" class="talks">
+        <div class="container">
+          <div class="section-header">
+            <h2>Ключевые доклады</h2>
+            <a href="#register" class="link-arrow">Записаться на поток →</a>
+          </div>
+
+          <div class="talks-grid">
+            <article class="talk-card">
+              <div class="talk-card__top">
+                <span class="talk-card__time">⏱ 11:30 – 12:30</span>
+                <span class="tag tag--blue">Веб-технологии</span>
+              </div>
+              <h3>Будущее веб-разработки</h3>
+              <p>Разбор новых стандартов браузерных API, серверных компонентов и ускорения фронтенда.</p>
+              <div class="talk-card__bottom">
+                <span>Спикер: <strong>Алексей Смирнов</strong></span>
+                <a href="#register" class="link-arrow">Подробнее →</a>
+              </div>
+            </article>
+
+            <article class="talk-card">
+              <div class="talk-card__top">
+                <span class="talk-card__time">⏱ 14:00 – 15:00</span>
+                <span class="tag tag--indigo">Искусственный интеллект</span>
+              </div>
+              <h3>ИИ в реальных бизнес-задачах</h3>
+              <p>Как интегрировать языковые модели в корпоративные сервисы и снизить затраты на поддержку.</p>
+              <div class="talk-card__bottom">
+                <span>Спикер: <strong>Илья Петров</strong></span>
+                <a href="#register" class="link-arrow">Подробнее →</a>
+              </div>
+            </article>
+
+            <article class="talk-card">
+              <div class="talk-card__top">
+                <span class="talk-card__time">⏱ 15:30 – 16:30</span>
+                <span class="tag tag--cyan">Продукты и UX</span>
+              </div>
+              <h3>Дизайн, который работает</h3>
+              <p>Метрики пользовательского опыта, дизайн-системы и быстрая проверка гипотез в команде.</p>
+              <div class="talk-card__bottom">
+                <span>Спикер: <strong>Ольга Васильева</strong></span>
+                <a href="#register" class="link-arrow">Подробнее →</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Спикеры -->
+      <section id="speakers" class="speakers">
+        <div class="container">
+          <div class="section-header">
+            <h2>Спикеры</h2>
+            <a href="#talks" class="link-arrow">Все доклады →</a>
+          </div>
+
+          <div class="speakers-grid">
+            <article class="speaker-card">
+              <div class="speaker-card__avatar speaker-card__avatar--1" role="img" aria-label="Фото спикера Алексей Смирнов">АС</div>
+              <div class="speaker-card__body">
+                <h3>Алексей Смирнов</h3>
+                <p class="speaker-card__role">CTO, ТехноСофт</p>
+                <p class="speaker-card__topic">«Будущее веб-разработки»</p>
+                <span class="tag tag--blue">Веб-технологии</span>
+              </div>
+            </article>
+
+            <article class="speaker-card">
+              <div class="speaker-card__avatar speaker-card__avatar--2" role="img" aria-label="Фото спикера Мария Ковалева">МК</div>
+              <div class="speaker-card__body">
+                <h3>Мария Ковалева</h3>
+                <p class="speaker-card__role">Product Lead, CloudTech</p>
+                <p class="speaker-card__topic">«Продуктовый подход в 2025»</p>
+                <span class="tag tag--cyan">Продукты</span>
+              </div>
+            </article>
+
+            <article class="speaker-card">
+              <div class="speaker-card__avatar speaker-card__avatar--3" role="img" aria-label="Фото спикера Илья Петров">ИП</div>
+              <div class="speaker-card__body">
+                <h3>Илья Петров</h3>
+                <p class="speaker-card__role">AI Researcher, NeuroLab</p>
+                <p class="speaker-card__topic">«ИИ в реальных бизнес-задачах»</p>
+                <span class="tag tag--indigo">Искусственный интеллект</span>
+              </div>
+            </article>
+
+            <article class="speaker-card">
+              <div class="speaker-card__avatar speaker-card__avatar--4" role="img" aria-label="Фото спикера Ольга Васильева">ОВ</div>
+              <div class="speaker-card__body">
+                <h3>Ольга Васильева</h3>
+                <p class="speaker-card__role">UX Director, DesignPro</p>
+                <p class="speaker-card__topic">«Дизайн, который работает»</p>
+                <span class="tag tag--green">Дизайн и UX</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Тарифы участия -->
+      <section id="pricing" class="pricing">
+        <div class="container">
+          <div class="section-header">
+            <h2>Тарифы участия</h2>
+          </div>
+
+          <div class="pricing-grid">
+            <article class="price-card">
+              <h3>Стандарт</h3>
+              <div class="price-card__amount">9 900 ₽</div>
+              <ul class="price-card__list">
+                <li>Доступ ко всем докладам</li>
+                <li>Материалы конференции</li>
+                <li>Кофе-брейки</li>
+              </ul>
+              <a href="#register" class="btn btn--outline">Купить билет</a>
+            </article>
+
+            <article class="price-card price-card--featured">
+              <span class="price-card__badge">Популярный</span>
+              <h3>Бизнес</h3>
+              <div class="price-card__amount">17 900 ₽</div>
+              <ul class="price-card__list">
+                <li>Всё из тарифа «Стандарт»</li>
+                <li>Доступ к закрытому нетворкингу</li>
+                <li>Запись докладов (6 месяцев)</li>
+                <li>Участие в вечернем приёме</li>
+              </ul>
+              <a href="#register" class="btn btn--primary">Купить билет</a>
+            </article>
+
+            <article class="price-card">
+              <h3>VIP</h3>
+              <div class="price-card__amount">29 900 ₽</div>
+              <ul class="price-card__list">
+                <li>Всё из тарифа «Бизнес»</li>
+                <li>Отдельная зона в зале</li>
+                <li>Личные встречи со спикерами</li>
+                <li>Эксклюзивные материалы</li>
+              </ul>
+              <a href="#register" class="btn btn--outline">Купить билет</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Регистрация / Призыв к действию -->
+      <section id="register" class="register">
+        <div class="container">
+          <div class="register-box">
+            <div class="register-box__info">
+              <h2>Станьте частью главного IT-события года</h2>
+              <p>Обменивайтесь опытом, находите партнёров и забронируйте место по выбранному тарифу.</p>
+            </div>
+
+            <form class="register-form" onsubmit="event.preventDefault(); alert('Заявка на билет успешно отправлена!');">
+              <div class="register-form__row">
+                <input type="text" placeholder="Ваше имя" required>
+                <input type="email" placeholder="Ваш Email" required>
+              </div>
+              <div class="register-form__row">
+                <select aria-label="Выбор тарифа">
+                  <option value="standard">Тариф «Стандарт» — 9 900 ₽</option>
+                  <option value="business" selected>Тариф «Бизнес» — 17 900 ₽</option>
+                  <option value="vip">Тариф «VIP» — 29 900 ₽</option>
+                </select>
+                <button type="submit" class="btn btn--primary">Купить билет →</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 9. Подвал -->
+    <footer class="footer">
+      <div class="container footer__container">
+        <a href="#top" class="logo">
+          <span class="logo__icon">▲</span>
+          <span class="logo__text">TechSummit</span>
+        </a>
+        <p class="footer__copy">© 2025 TechSummit. Все права защищены.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const burgerBtn = document.getElementById('burgerBtn');
+    const mainNav = document.getElementById('mainNav');
+    const modeSwitcher = document.getElementById('modeSwitcher');
+
+    modeSwitcher.addEventListener('click', () => {
+      document.body.classList.toggle('is-mobile');
+      mainNav.classList.remove('nav--open');
+    });
+
+    burgerBtn.addEventListener('click', () => {
+      mainNav.classList.toggle('nav--open');
+    });
+
+    document.querySelectorAll('.nav__link').forEach(link => {
+      link.addEventListener('click', () => {
+        mainNav.classList.remove('nav--open');
+      });
+    });
+
+    const dayTabs = document.querySelectorAll('.day-tab');
+    const scheduleGrids = document.querySelectorAll('.schedule-grid');
+
+    dayTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        dayTabs.forEach(t => t.classList.remove('day-tab--active'));
+        tab.classList.add('day-tab--active');
+
+        const targetId = tab.getAttribute('data-day');
+        scheduleGrids.forEach(grid => {
+          grid.classList.toggle('schedule-grid--hidden', grid.id !== targetId);
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
